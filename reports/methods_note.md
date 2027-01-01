@@ -28,6 +28,8 @@ Settings were chosen on 2022-23 to 2024-25 and frozen. The test year 2025-26 was
 
 Difference -0.8 points (95% range -2.8 to +1.5, resampling practices 1,000 times). Removing merged practices, or counting closed practices as "did not increase", does not change this. Without tirzepatide the model led the rule by 6.1 points.
 
+The score varies by year: on the three earlier years used to choose settings, the rule scored 64%, 48% and 81%.
+
 ## Supporting tests (run after the main test)
 - Fast growers kept growing: 54.4% clearly increased again, against 15.2% of other practices (2025-26).
 - Heavy dulaglutide users later had 23.3 more tirzepatide items per 1,000 patients (2024-25). Heavy semaglutide users had 22.9 more, so this does not show switching.
@@ -48,3 +50,5 @@ Visit climbing practices with larger lists first. This split by size was made af
 - Guidance and local funding shape prescribing. Promotion must follow the ABPI Code of Practice.
 
 *Source: NHS Business Services Authority, English Prescribing Dataset. NHSBSA Copyright 2021-2026. Licensed under the Open Government Licence v3.0. Patient lists: NHS England. Not reviewed or approved by NHSBSA.*
+
+*AI use: an AI coding agent (Claude Code) helped write the code, the analysis and the text.*

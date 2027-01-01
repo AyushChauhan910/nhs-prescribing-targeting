@@ -33,7 +33,7 @@ TEXT, WHITE, DEEP, TINT = (MSO_THEME_COLOR.TEXT_1, MSO_THEME_COLOR.BACKGROUND_1,
                            MSO_THEME_COLOR.TEXT_2, MSO_THEME_COLOR.BACKGROUND_2)
 TEAL, ORANGE, GREY = MSO_THEME_COLOR.ACCENT_1, MSO_THEME_COLOR.ACCENT_2, MSO_THEME_COLOR.ACCENT_3
 CREDIT = ("Source: NHSBSA English Prescribing Dataset. NHSBSA Copyright 2021-2026. Open Government Licence v3.0. "
-          "Patient lists: NHS England. Not reviewed or approved by NHSBSA.")
+          "Patient lists: NHS England. Not reviewed or approved by NHSBSA. AI was used to build this.")
 
 
 def value(key):

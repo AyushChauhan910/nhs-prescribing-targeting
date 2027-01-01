@@ -233,6 +233,36 @@
     "source": "src/nhsrx/pipeline.py",
     "value": 36
   },
+  "carry_over_beyond_carry_over_base_rate_pct": {
+    "note": "exploratory, run after the test",
+    "recorded": "2027-01-01",
+    "source": "scripts/carry_over_check.py",
+    "value": 25.0
+  },
+  "carry_over_beyond_carry_over_model_precision_pct": {
+    "note": "exploratory, run after the test",
+    "recorded": "2027-01-01",
+    "source": "scripts/carry_over_check.py",
+    "value": 54.4
+  },
+  "carry_over_beyond_carry_over_rule_precision_pct": {
+    "note": "exploratory, run after the test",
+    "recorded": "2027-01-01",
+    "source": "scripts/carry_over_check.py",
+    "value": 53.7
+  },
+  "carry_over_rule_picks_clear_on_carry_over_alone_pct": {
+    "note": "exploratory, run after the test",
+    "recorded": "2027-01-01",
+    "source": "scripts/carry_over_check.py",
+    "value": 7.1
+  },
+  "carry_over_rule_precision_pct": {
+    "note": "exploratory, run after the test",
+    "recorded": "2027-01-01",
+    "source": "scripts/carry_over_check.py",
+    "value": 74.5
+  },
   "class_items_202310": {
     "note": "GLP-1 and tirzepatide, all organisations",
     "recorded": "2026-12-31",

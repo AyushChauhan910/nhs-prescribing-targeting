@@ -39,6 +39,9 @@ The model minus the best rule is **-0.8 points** (95% range -2.8 to +1.5), so th
 - The half-year rule was **not** in the approved plan. It was added after earlier years showed how close it came, and before the test year was read. Against the three planned rules the model led by 8.4 points.
 - Without tirzepatide the model was ahead of the rule, 63.1% against 57.0%. This side check was fixed beforehand.
 - The model's probabilities were poorly calibrated. Only its ordering is usable.
+- **The score moves a lot by year.** On the three earlier years used to choose settings, the rule scored 64% (2022-23), 48% (2023-24) and 81% (2024-25), so do not expect 74.5% every year.
+
+**Is the rule just arithmetic?** A practice that only holds its May to October level shows a rise the next year, equal to the rule's own score. Only 7% of the rule's picks would have counted as "clearly increased" on that carry-over alone. Counting only growth beyond it, the rule's picks still scored 53.7% against 25.0% for all practices. <sub>Exploratory: checked after the test, by [`scripts/carry_over_check.py`](scripts/carry_over_check.py).</sub>
 
 ## Where to go
 
@@ -50,7 +53,7 @@ Climbing practices are far from evenly spread, so an even spread of visits would
 
 <img src="docs/img/forecast.png" alt="GLP-1 and tirzepatide items per working day since 2019, with a forecast to October 2027." width="100%">
 
-About **7.6 million items** are forecast for November 2026 to October 2027, 26% more than the year before. Read it loosely: the average monthly error has been 10.9% (against 21.6% for repeating last year), and the 80% range held only 42% of the time in past data.
+About **7.6 million items** are forecast for November 2026 to October 2027, 26% more than the year before. Read it loosely: the average monthly error has been 10.9% (against 13.9% for simply repeating the latest month, and 21.6% for repeating last year), and the 80% range held only 42% of the time in past data.
 
 ## What else the data showed
 
@@ -141,6 +144,7 @@ python scripts/readme_figures.py
 
 - Source: NHS Business Services Authority, English Prescribing Dataset. NHSBSA Copyright 2021-2026. Licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - Patient lists: NHS England. Practice list: NHS Organisation Data Service.
+- AI use: an AI coding agent (Claude Code) helped write the code, the analysis and the text.
 - This analysis has not been reviewed or approved by NHSBSA.
 
 Outside facts used: [NICE type 2 diabetes update, February 2026 (summary)](https://diabetesonthenet.com/diabetes-primary-care/factsheet-nice-ng28-feb-2026/) · [tirzepatide funding for obesity in primary care (summary)](https://diabetesonthenet.com/diabetes-primary-care/tirzepatide-rollout-nhs-england/) · [NHS Constitution handbook](https://www.gov.uk/government/publications/supplements-to-the-nhs-constitution-for-england/the-handbook-to-the-nhs-constitution-for-england) on funding NICE-recommended medicines · [ABPI Code of Practice 2024](https://www.abpi.org.uk/reputation/abpi-2024-code-of-practice/)

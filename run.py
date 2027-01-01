@@ -22,3 +22,4 @@ if step in ("all", "analyse"):
     runpy.run_path("scripts/phase7.py", run_name="__main__")  # and this
     runpy.run_path("scripts/phase8.py", run_name="__main__")  # and this
     runpy.run_path("scripts/phase9.py", run_name="__main__")  # exploratory
+    runpy.run_path("scripts/carry_over_check.py", run_name="__main__")  # exploratory
