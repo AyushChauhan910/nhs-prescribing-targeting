@@ -1,0 +1,29 @@
+class,method,error_pct,recent_error_pct,starting_points,recent_starting_points
+DPP-4,same month last year,3.06,2.282,83,25
+DPP-4,latest month,4.711,4.332,83,25
+DPP-4,smoothing,2.942,2.256,83,25
+DPP-4,regression,4.137,2.762,83,25
+GLP-1 and tirzepatide,same month last year,21.621,28.534,83,25
+GLP-1 and tirzepatide,latest month,13.854,18.497,83,25
+GLP-1 and tirzepatide,smoothing,10.946,14.906,83,25
+GLP-1 and tirzepatide,regression,14.527,22.779,83,25
+SGLT2,same month last year,23.976,20.974,83,25
+SGLT2,latest month,13.819,11.509,83,25
+SGLT2,smoothing,5.292,2.703,83,25
+SGLT2,regression,9.337,11.869,83,25
+insulin,same month last year,3.908,2.549,83,25
+insulin,latest month,5.773,4.956,83,25
+insulin,smoothing,3.243,2.703,83,25
+insulin,regression,3.615,3.389,83,25
+metformin,same month last year,3.714,3.56,83,25
+metformin,latest month,4.983,4.645,83,25
+metformin,smoothing,2.263,1.58,83,25
+metformin,regression,2.598,2.252,83,25
+other,same month last year,8.648,8.422,83,25
+other,latest month,6.833,7.187,83,25
+other,smoothing,3.244,4.059,83,25
+other,regression,3.317,4.365,83,25
+sulfonylurea,same month last year,3.804,2.941,83,25
+sulfonylurea,latest month,5.089,4.577,83,25
+sulfonylurea,smoothing,2.236,2.225,83,25
+sulfonylurea,regression,2.633,2.77,83,25

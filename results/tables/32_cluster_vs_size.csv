@@ -1,0 +1,7 @@
+grouping,group,practices,clear_pct,median_rate_before,median_patients
+cluster,1,2434,15.407,52.634,9931.167
+cluster,2,2147,16.442,55.329,8124.0
+cluster,3,1501,52.898,116.658,8719.667
+size band,1,2018,27.602,65.929,4968.0
+size band,2,2030,25.123,65.599,8867.167
+size band,3,2034,22.37,64.033,15038.5

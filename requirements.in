@@ -1,0 +1,15 @@
+pandas
+numpy
+duckdb
+pyarrow
+requests
+scipy
+scikit-learn
+statsmodels
+matplotlib
+xgboost
+shap
+jupyterlab
+ipykernel
+pytest
+python-pptx

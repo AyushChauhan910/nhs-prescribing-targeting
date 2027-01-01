@@ -1,0 +1,7 @@
+medicine,from_year,to_year,quantity_per_item_change_pct,items_covered_pct
+Dulaglutide,2022,2026,0.9,100.0
+Semaglutide,2022,2026,-4.3,62.9
+Liraglutide,2022,2026,-7.8,44.8
+Tirzepatide,2024,2026,-8.1,100.0
+Dapagliflozin,2022,2026,-3.9,100.0
+Metformin hydrochloride,2022,2026,-0.7,100.0

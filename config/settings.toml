@@ -1,0 +1,12 @@
+seed = 20261231
+
+# Coverage: every GP practice in England (decided after phase 1's cost estimate).
+
+[dates]
+practice_data_start = "2020-11"
+last_month_before_test = "2025-10"
+last_month = "2026-10"
+
+# National totals printed on the NHS England publication pages, to check each file is complete
+[published_patient_totals]
+"2020-10" = 60470172

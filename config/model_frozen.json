@@ -1,0 +1,32 @@
+{
+  "transform": "plain",
+  "strength": 0.1,
+  "features": [
+    "rate",
+    "half_change",
+    "class_share",
+    "semaglutide_rate",
+    "sglt2_share",
+    "list_size",
+    "area_trend"
+  ],
+  "rules": {
+    "biggest_list": "list_size",
+    "grew_most": "growth",
+    "highest_rate": "rate",
+    "half_year_rise": "half_change"
+  },
+  "top_share": 0.25,
+  "wobble_multiple": 2,
+  "min_items_for_phi": 120,
+  "items_floor": 12,
+  "min_patients": 1000,
+  "capacities": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "main_capacity": 0.1,
+  "resamples": 1000,
+  "seed": 20261231
+}

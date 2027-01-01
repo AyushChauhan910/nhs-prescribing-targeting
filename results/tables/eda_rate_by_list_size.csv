@@ -1,0 +1,5 @@
+size_quarter,practices,median_patients,p10,median,p90,outliers
+smallest,1530,4425.8,23.8,66.1,142.0,76
+second,1529,7429.0,26.3,64.6,126.7,34
+third,1529,10606.0,26.4,68.1,125.6,32
+largest,1529,16596.0,24.7,62.8,117.3,23

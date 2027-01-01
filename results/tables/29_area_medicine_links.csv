@@ -1,0 +1,4 @@
+link,rank_correlation,low,high
+drop_vs_semaglutide,0.0757,-0.3146,0.4326
+drop_vs_tirzepatide,0.5954,0.2667,0.855
+start_vs_tirzepatide,0.443,0.0692,0.7732

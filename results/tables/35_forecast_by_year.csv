@@ -1,0 +1,197 @@
+class,method,year_to_oct,forecast_items,actual_items,error_pct
+DPP-4,same month last year,2020,6496810.32,6777756.0,-4.145
+DPP-4,same month last year,2021,6755433.798,6840255.0,-1.24
+DPP-4,same month last year,2022,6816042.901,6930588.0,-1.653
+DPP-4,same month last year,2023,6956794.623,6888565.0,0.99
+DPP-4,same month last year,2024,6955353.263,7179648.0,-3.124
+DPP-4,same month last year,2025,7155519.273,7110846.0,0.628
+DPP-4,same month last year,2026,7083575.16,7014945.0,0.978
+DPP-4,latest month,2020,6355822.0,6777756.0,-6.225
+DPP-4,latest month,2021,6652582.364,6840255.0,-2.744
+DPP-4,latest month,2022,6717130.524,6930588.0,-3.08
+DPP-4,latest month,2023,6845364.0,6888565.0,-0.627
+DPP-4,latest month,2024,6801854.455,7179648.0,-5.262
+DPP-4,latest month,2025,6809176.0,7110846.0,-4.242
+DPP-4,latest month,2026,6698039.478,7014945.0,-4.518
+DPP-4,smoothing,2020,7092635.635,6777756.0,4.646
+DPP-4,smoothing,2021,6878453.539,6840255.0,0.558
+DPP-4,smoothing,2022,6883678.806,6930588.0,-0.677
+DPP-4,smoothing,2023,7075571.965,6888565.0,2.715
+DPP-4,smoothing,2024,6989810.745,7179648.0,-2.644
+DPP-4,smoothing,2025,7276887.95,7110846.0,2.335
+DPP-4,smoothing,2026,7049640.759,7014945.0,0.495
+DPP-4,regression,2020,7250096.454,6777756.0,6.969
+DPP-4,regression,2021,7263817.199,6840255.0,6.192
+DPP-4,regression,2022,7046945.333,6930588.0,1.679
+DPP-4,regression,2023,7056064.569,6888565.0,2.432
+DPP-4,regression,2024,7011827.283,7179648.0,-2.337
+DPP-4,regression,2025,7191742.818,7110846.0,1.138
+DPP-4,regression,2026,7230908.785,7014945.0,3.079
+GLP-1 and tirzepatide,same month last year,2020,1257413.854,1551520.0,-18.956
+GLP-1 and tirzepatide,same month last year,2021,1546389.77,1885802.0,-17.998
+GLP-1 and tirzepatide,same month last year,2022,1877451.248,2501065.0,-24.934
+GLP-1 and tirzepatide,same month last year,2023,2512624.839,2887342.0,-12.978
+GLP-1 and tirzepatide,same month last year,2024,2915934.942,2897371.0,0.641
+GLP-1 and tirzepatide,same month last year,2025,2889341.254,4512730.0,-35.974
+GLP-1 and tirzepatide,same month last year,2026,4494431.12,6043939.0,-25.637
+GLP-1 and tirzepatide,latest month,2020,1333486.0,1551520.0,-14.053
+GLP-1 and tirzepatide,latest month,2021,1604953.636,1885802.0,-14.893
+GLP-1 and tirzepatide,latest month,2022,2077598.714,2501065.0,-16.931
+GLP-1 and tirzepatide,latest month,2023,2849472.0,2887342.0,-1.312
+GLP-1 and tirzepatide,latest month,2024,2531745.0,2897371.0,-12.619
+GLP-1 and tirzepatide,latest month,2025,3403917.0,4512730.0,-24.571
+GLP-1 and tirzepatide,latest month,2026,5048984.348,6043939.0,-16.462
+GLP-1 and tirzepatide,smoothing,2020,1551564.622,1551520.0,0.003
+GLP-1 and tirzepatide,smoothing,2021,1783365.147,1885802.0,-5.432
+GLP-1 and tirzepatide,smoothing,2022,2387136.542,2501065.0,-4.555
+GLP-1 and tirzepatide,smoothing,2023,3346214.692,2887342.0,15.893
+GLP-1 and tirzepatide,smoothing,2024,2375780.404,2897371.0,-18.002
+GLP-1 and tirzepatide,smoothing,2025,3778287.795,4512730.0,-16.275
+GLP-1 and tirzepatide,smoothing,2026,5873656.808,6043939.0,-2.817
+GLP-1 and tirzepatide,regression,2020,1465514.469,1551520.0,-5.543
+GLP-1 and tirzepatide,regression,2021,1880647.384,1885802.0,-0.273
+GLP-1 and tirzepatide,regression,2022,2307210.017,2501065.0,-7.751
+GLP-1 and tirzepatide,regression,2023,3145774.329,2887342.0,8.951
+GLP-1 and tirzepatide,regression,2024,3704547.522,2897371.0,27.859
+GLP-1 and tirzepatide,regression,2025,3136830.391,4512730.0,-30.489
+GLP-1 and tirzepatide,regression,2026,5147847.044,6043939.0,-14.826
+SGLT2,same month last year,2020,2892324.852,3647586.0,-20.706
+SGLT2,same month last year,2021,3635313.838,4490965.0,-19.053
+SGLT2,same month last year,2022,4471383.866,6340761.0,-29.482
+SGLT2,same month last year,2023,6373435.226,9324640.0,-31.65
+SGLT2,same month last year,2024,9420696.764,12776263.0,-26.264
+SGLT2,same month last year,2025,12737354.697,16059685.0,-20.687
+SGLT2,same month last year,2026,15996619.198,19182494.0,-16.608
+SGLT2,latest month,2020,3083729.0,3647586.0,-15.458
+SGLT2,latest month,2021,3802141.636,4490965.0,-15.338
+SGLT2,latest month,2022,4964684.381,6340761.0,-21.702
+SGLT2,latest month,2023,7505736.0,9324640.0,-19.506
+SGLT2,latest month,2024,10569725.091,12776263.0,-17.271
+SGLT2,latest month,2025,13515040.0,16059685.0,-15.845
+SGLT2,latest month,2026,16624944.0,19182494.0,-13.333
+SGLT2,smoothing,2020,3592671.633,3647586.0,-1.505
+SGLT2,smoothing,2021,4068978.435,4490965.0,-9.396
+SGLT2,smoothing,2022,5750484.105,6340761.0,-9.309
+SGLT2,smoothing,2023,9367608.537,9324640.0,0.461
+SGLT2,smoothing,2024,12787461.416,12776263.0,0.088
+SGLT2,smoothing,2025,15735331.79,16059685.0,-2.02
+SGLT2,smoothing,2026,18952516.592,19182494.0,-1.199
+SGLT2,regression,2020,3887594.23,3647586.0,6.58
+SGLT2,regression,2021,4718627.123,4490965.0,5.069
+SGLT2,regression,2022,5604985.852,6340761.0,-11.604
+SGLT2,regression,2023,8186537.229,9324640.0,-12.205
+SGLT2,regression,2024,13466891.154,12776263.0,5.406
+SGLT2,regression,2025,18283471.82,16059685.0,13.847
+SGLT2,regression,2026,21292949.062,19182494.0,11.002
+insulin,same month last year,2020,7562493.234,7631051.0,-0.898
+insulin,same month last year,2021,7612416.786,7677331.0,-0.846
+insulin,same month last year,2022,7649067.379,8007019.0,-4.47
+insulin,same month last year,2023,8036961.92,8243680.0,-2.508
+insulin,same month last year,2024,8323500.358,8707591.0,-4.411
+insulin,same month last year,2025,8678793.689,8723146.0,-0.508
+insulin,same month last year,2026,8690874.372,8699768.0,-0.102
+insulin,latest month,2020,7332985.0,7631051.0,-3.906
+insulin,latest month,2021,7399166.727,7677331.0,-3.623
+insulin,latest month,2022,7560323.19,8007019.0,-5.579
+insulin,latest month,2023,7989252.0,8243680.0,-3.086
+insulin,latest month,2024,8097462.273,8707591.0,-7.007
+insulin,latest month,2025,8236305.0,8723146.0,-5.581
+insulin,latest month,2026,8195708.348,8699768.0,-5.794
+insulin,smoothing,2020,7700953.685,7631051.0,0.916
+insulin,smoothing,2021,7739607.046,7677331.0,0.811
+insulin,smoothing,2022,7774855.158,8007019.0,-2.9
+insulin,smoothing,2023,8082581.743,8243680.0,-1.954
+insulin,smoothing,2024,8345798.346,8707591.0,-4.155
+insulin,smoothing,2025,8939427.612,8723146.0,2.479
+insulin,smoothing,2026,8839207.796,8699768.0,1.603
+insulin,regression,2020,7759634.533,7631051.0,1.685
+insulin,regression,2021,7787486.293,7677331.0,1.435
+insulin,regression,2022,7724244.171,8007019.0,-3.532
+insulin,regression,2023,8224359.491,8243680.0,-0.234
+insulin,regression,2024,8656238.464,8707591.0,-0.59
+insulin,regression,2025,8971347.758,8723146.0,2.845
+insulin,regression,2026,8985928.111,8699768.0,3.289
+metformin,same month last year,2020,22290416.662,22864045.0,-2.509
+metformin,same month last year,2021,22790882.551,23193487.0,-1.736
+metformin,same month last year,2022,23110519.51,24044707.0,-3.885
+metformin,same month last year,2023,24139051.624,25002487.0,-3.453
+metformin,same month last year,2024,25245948.701,26163701.0,-3.508
+metformin,same month last year,2025,26076977.989,27066332.0,-3.655
+metformin,same month last year,2026,26962840.449,27708068.0,-2.69
+metformin,latest month,2020,21480283.0,22864045.0,-6.052
+metformin,latest month,2021,22360189.091,23193487.0,-3.593
+metformin,latest month,2022,22819593.286,24044707.0,-5.095
+metformin,latest month,2023,24198468.0,25002487.0,-3.216
+metformin,latest month,2024,24621305.273,26163701.0,-5.895
+metformin,latest month,2025,25201627.0,27066332.0,-6.889
+metformin,latest month,2026,25934722.435,27708068.0,-6.4
+metformin,smoothing,2020,22717779.51,22864045.0,-0.64
+metformin,smoothing,2021,23144108.951,23193487.0,-0.213
+metformin,smoothing,2022,23469583.968,24044707.0,-2.392
+metformin,smoothing,2023,24364093.473,25002487.0,-2.553
+metformin,smoothing,2024,26181497.185,26163701.0,0.068
+metformin,smoothing,2025,27039394.884,27066332.0,-0.1
+metformin,smoothing,2026,27865741.37,27708068.0,0.569
+metformin,regression,2020,22905711.262,22864045.0,0.182
+metformin,regression,2021,23396157.47,23193487.0,0.874
+metformin,regression,2022,23664932.705,24044707.0,-1.579
+metformin,regression,2023,24753816.911,25002487.0,-0.995
+metformin,regression,2024,26234104.754,26163701.0,0.269
+metformin,regression,2025,27045202.111,27066332.0,-0.078
+metformin,regression,2026,28000297.189,27708068.0,1.055
+other,same month last year,2020,888599.895,816184.0,8.872
+other,same month last year,2021,813582.757,735040.0,10.686
+other,same month last year,2022,732809.555,672987.0,8.889
+other,same month last year,2023,675371.231,622607.0,8.475
+other,same month last year,2024,628501.291,604641.0,3.946
+other,same month last year,2025,602569.858,560524.0,7.501
+other,same month last year,2026,558430.975,492320.0,13.428
+other,latest month,2020,818246.0,816184.0,0.253
+other,latest month,2021,762781.091,735040.0,3.774
+other,latest month,2022,684967.048,672987.0,1.78
+other,latest month,2023,642024.0,622607.0,3.119
+other,latest month,2024,592362.636,604641.0,-2.031
+other,latest month,2025,553344.0,560524.0,-1.281
+other,latest month,2026,499069.565,492320.0,1.371
+other,smoothing,2020,827840.004,816184.0,1.428
+other,smoothing,2021,759695.215,735040.0,3.354
+other,smoothing,2022,677304.615,672987.0,0.642
+other,smoothing,2023,631969.837,622607.0,1.504
+other,smoothing,2024,584832.399,604641.0,-3.276
+other,smoothing,2025,577183.283,560524.0,2.972
+other,smoothing,2026,524996.697,492320.0,6.637
+other,regression,2020,816901.166,816184.0,0.088
+other,regression,2021,747885.894,735040.0,1.748
+other,regression,2022,669673.287,672987.0,-0.492
+other,regression,2023,613917.117,622607.0,-1.396
+other,regression,2024,578418.75,604641.0,-4.337
+other,regression,2025,564004.602,560524.0,0.621
+other,regression,2026,531846.251,492320.0,8.029
+sulfonylurea,same month last year,2020,7552103.174,7206244.0,4.799
+sulfonylurea,same month last year,2021,7182958.231,6895853.0,4.163
+sulfonylurea,same month last year,2022,6872769.711,6659162.0,3.208
+sulfonylurea,same month last year,2023,6683605.886,6419665.0,4.111
+sulfonylurea,same month last year,2024,6481660.362,6481558.0,0.002
+sulfonylurea,same month last year,2025,6459414.914,6353497.0,1.667
+sulfonylurea,same month last year,2026,6329566.471,6106707.0,3.649
+sulfonylurea,latest month,2020,7038812.0,7206244.0,-2.323
+sulfonylurea,latest month,2021,6877137.273,6895853.0,-0.271
+sulfonylurea,latest month,2022,6607814.048,6659162.0,-0.771
+sulfonylurea,latest month,2023,6452172.0,6419665.0,0.506
+sulfonylurea,latest month,2024,6230331.364,6481558.0,-3.876
+sulfonylurea,latest month,2025,6100083.0,6353497.0,-3.989
+sulfonylurea,latest month,2026,5901500.348,6106707.0,-3.36
+sulfonylurea,smoothing,2020,7226848.079,7206244.0,0.286
+sulfonylurea,smoothing,2021,6846168.72,6895853.0,-0.72
+sulfonylurea,smoothing,2022,6608563.817,6659162.0,-0.76
+sulfonylurea,smoothing,2023,6517283.932,6419665.0,1.521
+sulfonylurea,smoothing,2024,6317839.473,6481558.0,-2.526
+sulfonylurea,smoothing,2025,6411085.783,6353497.0,0.906
+sulfonylurea,smoothing,2026,6252615.455,6106707.0,2.389
+sulfonylurea,regression,2020,7258590.483,7206244.0,0.726
+sulfonylurea,regression,2021,6856459.265,6895853.0,-0.571
+sulfonylurea,regression,2022,6576937.851,6659162.0,-1.235
+sulfonylurea,regression,2023,6439469.835,6419665.0,0.309
+sulfonylurea,regression,2024,6264369.83,6481558.0,-3.351
+sulfonylurea,regression,2025,6294517.496,6353497.0,-0.928
+sulfonylurea,regression,2026,6303423.892,6106707.0,3.221

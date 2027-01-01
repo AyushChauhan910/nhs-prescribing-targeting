@@ -1,0 +1,106 @@
+{
+  "main": {
+    "practices": 6086,
+    "base_rate": 0.2500821557673349,
+    "phi": 1.0,
+    "brier": 0.162853386313254,
+    "closers": 29,
+    "fell_below_minimum": 2,
+    "excluded_merged": 0,
+    "top_quarter": 1522,
+    "removed_by_wobble": 0,
+    "coefficients": {
+      "rate": 0.502426593247942,
+      "half_change": 1.111598788211389,
+      "class_share": -0.2789594100403491,
+      "semaglutide_rate": -0.07484948163201628,
+      "sglt2_share": -0.057813236959721986,
+      "list_size": -0.03864801528446417,
+      "area_trend": -0.23171412373604294
+    },
+    "trained_on": [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "main_without_merged": {
+    "practices": 5706,
+    "base_rate": 0.2500876270592359,
+    "phi": 1.0,
+    "brier": 0.1625257331907382,
+    "closers": 13,
+    "fell_below_minimum": 2,
+    "excluded_merged": 882,
+    "top_quarter": 1427,
+    "removed_by_wobble": 0,
+    "coefficients": {
+      "rate": 0.5003957728140487,
+      "half_change": 1.1143237305693603,
+      "class_share": -0.27823494587053166,
+      "semaglutide_rate": -0.08615417491943946,
+      "sglt2_share": -0.0490718472113554,
+      "list_size": -0.015257189934245076,
+      "area_trend": -0.2277253775195048
+    },
+    "trained_on": [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "no_tirzepatide": {
+    "practices": 6086,
+    "base_rate": 0.21064738744659875,
+    "phi": 1.0,
+    "brier": 0.15332192951256318,
+    "closers": 29,
+    "fell_below_minimum": 2,
+    "excluded_merged": 0,
+    "top_quarter": 1522,
+    "removed_by_wobble": 240,
+    "coefficients": {
+      "rate": 0.14021575350050605,
+      "half_change": 1.208148891864723,
+      "class_share": -0.36786794758979235,
+      "semaglutide_rate": -0.10533716012048634,
+      "sglt2_share": 0.18771821699416824,
+      "list_size": 0.017994929307888922,
+      "area_trend": 0.5402753632349622
+    },
+    "trained_on": [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "no_tirzepatide_without_merged": {
+    "practices": 5706,
+    "base_rate": 0.21100595864002805,
+    "phi": 1.0,
+    "brier": 0.15254616985620023,
+    "closers": 13,
+    "fell_below_minimum": 2,
+    "excluded_merged": 882,
+    "top_quarter": 1427,
+    "removed_by_wobble": 223,
+    "coefficients": {
+      "rate": 0.12519741358557868,
+      "half_change": 1.219886795312734,
+      "class_share": -0.3548654175949298,
+      "semaglutide_rate": -0.12118115206629204,
+      "sglt2_share": 0.2046133944525576,
+      "list_size": 0.03573355618259749,
+      "area_trend": 0.535954974542424
+    },
+    "trained_on": [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  }
+}

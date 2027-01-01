@@ -1,0 +1,8 @@
+input,xgboost_mean_abs_shap,logistic_weight,shap_share_pct,ranking_share_pct
+half_change,1.2092,1.1116,55.5364,61.0827
+area_trend,0.4089,-0.2317,18.7816,11.9705
+rate,0.3233,0.5024,14.8498,13.555
+class_share,0.1481,-0.279,6.8025,9.0713
+sglt2_share,0.0446,-0.0578,2.0464,1.5156
+list_size,0.0331,-0.0386,1.5211,2.153
+semaglutide_rate,0.0101,-0.0748,0.4622,0.6519

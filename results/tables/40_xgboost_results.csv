@@ -1,0 +1,13 @@
+year_to_oct,method,precision_pct,selected,extra_items
+2023,XGBoost,64.83,617,93030.0
+2023,logistic regression,63.695,617,92502.0
+2023,half-year rise rule,64.019,617,90985.0
+2024,XGBoost,51.792,614,50468.0
+2024,logistic regression,48.371,614,45630.0
+2024,half-year rise rule,48.371,614,48002.0
+2025,XGBoost,76.634,612,334115.0
+2025,logistic regression,82.353,612,311376.0
+2025,half-year rise rule,80.556,612,306757.0
+2026,XGBoost,75.534,609,268674.0
+2026,logistic regression,73.727,609,247923.0
+2026,half-year rise rule,74.548,609,256525.0

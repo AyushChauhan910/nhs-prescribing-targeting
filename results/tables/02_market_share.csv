@@ -1,0 +1,148 @@
+level,year_to_oct,name,items,share_pct
+class,2015,metformin,19510902,47.4
+class,2015,sulfonylurea,8493109,20.6
+class,2015,insulin,6778303,16.5
+class,2015,DPP-4,3817435,9.3
+class,2015,other,1286838,3.1
+class,2015,GLP-1 and tirzepatide,760081,1.8
+class,2015,SGLT2,551306,1.3
+class,2016,metformin,20511683,47.0
+class,2016,sulfonylurea,8464270,19.4
+class,2016,insulin,6998607,16.0
+class,2016,DPP-4,4570922,10.5
+class,2016,other,1163123,2.7
+class,2016,SGLT2,1101564,2.5
+class,2016,GLP-1 and tirzepatide,832629,1.9
+class,2017,metformin,21120589,46.6
+class,2017,sulfonylurea,8205275,18.1
+class,2017,insulin,7158244,15.8
+class,2017,DPP-4,5282240,11.6
+class,2017,SGLT2,1624435,3.6
+class,2017,other,1051730,2.3
+class,2017,GLP-1 and tirzepatide,907168,2.0
+class,2018,metformin,21717022,46.1
+class,2018,sulfonylurea,7915443,16.8
+class,2018,insulin,7318476,15.5
+class,2018,DPP-4,5959565,12.6
+class,2018,SGLT2,2205390,4.7
+class,2018,GLP-1 and tirzepatide,1042297,2.2
+class,2018,other,966824,2.1
+class,2019,metformin,22284777,45.5
+class,2019,insulin,7558915,15.4
+class,2019,sulfonylurea,7549521,15.4
+class,2019,DPP-4,6495486,13.3
+class,2019,SGLT2,2892406,5.9
+class,2019,GLP-1 and tirzepatide,1257483,2.6
+class,2019,other,888292,1.8
+class,2020,metformin,22864045,45.3
+class,2020,insulin,7631051,15.1
+class,2020,sulfonylurea,7206244,14.3
+class,2020,DPP-4,6777756,13.4
+class,2020,SGLT2,3647586,7.2
+class,2020,GLP-1 and tirzepatide,1551520,3.1
+class,2020,other,816184,1.6
+class,2021,metformin,23193487,44.8
+class,2021,insulin,7677331,14.8
+class,2021,sulfonylurea,6895853,13.3
+class,2021,DPP-4,6840255,13.2
+class,2021,SGLT2,4490965,8.7
+class,2021,GLP-1 and tirzepatide,1885802,3.6
+class,2021,other,735040,1.4
+class,2022,metformin,24044707,43.6
+class,2022,insulin,8007019,14.5
+class,2022,DPP-4,6930588,12.6
+class,2022,sulfonylurea,6659162,12.1
+class,2022,SGLT2,6340761,11.5
+class,2022,GLP-1 and tirzepatide,2501065,4.5
+class,2022,other,672987,1.2
+class,2023,metformin,25002487,42.1
+class,2023,SGLT2,9324640,15.7
+class,2023,insulin,8243680,13.9
+class,2023,DPP-4,6888565,11.6
+class,2023,sulfonylurea,6419665,10.8
+class,2023,GLP-1 and tirzepatide,2887342,4.9
+class,2023,other,622607,1.0
+class,2024,metformin,26163701,40.4
+class,2024,SGLT2,12776263,19.7
+class,2024,insulin,8707591,13.4
+class,2024,DPP-4,7179648,11.1
+class,2024,sulfonylurea,6481558,10.0
+class,2024,GLP-1 and tirzepatide,2897371,4.5
+class,2024,other,604641,0.9
+class,2025,metformin,27066332,38.5
+class,2025,SGLT2,16059685,22.8
+class,2025,insulin,8723146,12.4
+class,2025,DPP-4,7110846,10.1
+class,2025,sulfonylurea,6353497,9.0
+class,2025,GLP-1 and tirzepatide,4512730,6.4
+class,2025,other,560524,0.8
+class,2026,metformin,27708068,36.8
+class,2026,SGLT2,19182494,25.5
+class,2026,insulin,8699768,11.6
+class,2026,DPP-4,7014945,9.3
+class,2026,sulfonylurea,6106707,8.1
+class,2026,GLP-1 and tirzepatide,6043939,8.0
+class,2026,other,492320,0.7
+medicine in class,2015,Liraglutide,433056,57.0
+medicine in class,2015,Exenatide,238497,31.4
+medicine in class,2015,Lixisenatide,86774,11.4
+medicine in class,2015,Dulaglutide,1754,0.2
+medicine in class,2016,Liraglutide,476837,57.3
+medicine in class,2016,Exenatide,229275,27.5
+medicine in class,2016,Lixisenatide,87878,10.6
+medicine in class,2016,Dulaglutide,38639,4.6
+medicine in class,2017,Liraglutide,476076,52.5
+medicine in class,2017,Exenatide,197065,21.7
+medicine in class,2017,Dulaglutide,159224,17.6
+medicine in class,2017,Lixisenatide,74768,8.2
+medicine in class,2017,Albiglutide,35,0.0
+medicine in class,2018,Liraglutide,495166,47.5
+medicine in class,2018,Dulaglutide,324606,31.1
+medicine in class,2018,Exenatide,161384,15.5
+medicine in class,2018,Lixisenatide,61114,5.9
+medicine in class,2018,Albiglutide,27,0.0
+medicine in class,2019,Liraglutide,522342,41.5
+medicine in class,2019,Dulaglutide,509977,40.6
+medicine in class,2019,Exenatide,128636,10.2
+medicine in class,2019,Semaglutide,48422,3.9
+medicine in class,2019,Lixisenatide,48106,3.8
+medicine in class,2020,Dulaglutide,656403,42.3
+medicine in class,2020,Liraglutide,479467,30.9
+medicine in class,2020,Semaglutide,283429,18.3
+medicine in class,2020,Exenatide,96033,6.2
+medicine in class,2020,Lixisenatide,36188,2.3
+medicine in class,2021,Dulaglutide,806664,42.8
+medicine in class,2021,Semaglutide,567138,30.1
+medicine in class,2021,Liraglutide,409894,21.7
+medicine in class,2021,Exenatide,75078,4.0
+medicine in class,2021,Lixisenatide,27028,1.4
+medicine in class,2022,Dulaglutide,1098692,43.9
+medicine in class,2022,Semaglutide,987256,39.5
+medicine in class,2022,Liraglutide,340000,13.6
+medicine in class,2022,Exenatide,56061,2.2
+medicine in class,2022,Lixisenatide,19056,0.8
+medicine in class,2023,Dulaglutide,1254815,43.5
+medicine in class,2023,Semaglutide,1239072,42.9
+medicine in class,2023,Liraglutide,322411,11.2
+medicine in class,2023,Exenatide,58269,2.0
+medicine in class,2023,Lixisenatide,12771,0.4
+medicine in class,2023,Tirzepatide,4,0.0
+medicine in class,2024,Semaglutide,1446012,49.9
+medicine in class,2024,Dulaglutide,945845,32.6
+medicine in class,2024,Tirzepatide,407535,14.1
+medicine in class,2024,Exenatide,52907,1.8
+medicine in class,2024,Liraglutide,42381,1.5
+medicine in class,2024,Lixisenatide,2691,0.1
+medicine in class,2025,Tirzepatide,2325476,51.5
+medicine in class,2025,Semaglutide,1539913,34.1
+medicine in class,2025,Dulaglutide,608963,13.5
+medicine in class,2025,Exenatide,26265,0.6
+medicine in class,2025,Liraglutide,12048,0.3
+medicine in class,2025,Lixisenatide,65,0.0
+medicine in class,2026,Tirzepatide,3876449,64.1
+medicine in class,2026,Semaglutide,1651983,27.3
+medicine in class,2026,Dulaglutide,497017,8.2
+medicine in class,2026,Liraglutide,17219,0.3
+medicine in class,2026,Exenatide,1264,0.0
+medicine in class,2026,Orforglipron,4,0.0
+medicine in class,2026,Lixisenatide,3,0.0

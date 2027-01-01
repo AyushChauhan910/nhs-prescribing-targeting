@@ -1,0 +1,67 @@
+substance_code,substance,class,in_scope,combination,items_2014_2026,first_month,last_month,reason
+0601023AK,Alogliptin,DPP-4,True,False,13322540,201401,202610,name contains a gliptin
+0601023AJ,Alogliptin/metformin,DPP-4,True,True,644233,201401,202610,name contains a gliptin
+0601023AE,Linagliptin,DPP-4,True,False,25446536,201401,202610,name contains a gliptin
+0601023AF,Linagliptin/metformin,DPP-4,True,True,640646,201401,202610,name contains a gliptin
+0601023AD,Metformin hydrochloride/sitagliptin,DPP-4,True,True,1784648,201401,202610,name contains a gliptin
+0601023Z0,Metformin hydrochloride/vildagliptin,DPP-4,True,True,585695,201401,202610,name contains a gliptin
+0601023AC,Saxagliptin,DPP-4,True,False,2588877,201401,202610,name contains a gliptin
+0601023AH,Saxagliptin/metformin,DPP-4,True,True,100706,201401,202610,name contains a gliptin
+0601023X0,Sitagliptin,DPP-4,True,False,31770018,201401,202610,name contains a gliptin
+0601023AA,Vildagliptin,DPP-4,True,False,671165,201401,202610,name contains a gliptin
+0601023AS,Albiglutide,GLP-1 and tirzepatide,True,False,62,201701,201806,GLP-1 receptor agonist or tirzepatide
+0601023AQ,Dulaglutide,GLP-1 and tirzepatide,True,False,6902599,201501,202610,GLP-1 receptor agonist or tirzepatide
+0601023Y0,Exenatide,GLP-1 and tirzepatide,True,False,1531158,201401,202610,GLP-1 receptor agonist or tirzepatide
+0601023AB,Liraglutide,GLP-1 and tirzepatide,True,False,4402626,201401,202610,GLP-1 receptor agonist or tirzepatide
+0601023AI,Lixisenatide,GLP-1 and tirzepatide,True,False,504582,201401,202512,GLP-1 receptor agonist or tirzepatide
+0601023BA,Orforglipron,GLP-1 and tirzepatide,True,False,4,202609,202610,GLP-1 receptor agonist or tirzepatide
+0601023AW,Semaglutide,GLP-1 and tirzepatide,True,False,7813636,201812,202610,GLP-1 receptor agonist or tirzepatide
+0601023AZ,Tirzepatide,GLP-1 and tirzepatide,True,False,6609464,202302,202610,GLP-1 receptor agonist or tirzepatide
+0601023AM,Canagliflozin,SGLT2,True,False,6900654,201402,202610,name contains a gliflozin
+0601023AP,Canagliflozin/metformin,SGLT2,True,True,106887,201412,202610,name contains a gliflozin
+0601023AG,Dapagliflozin,SGLT2,True,False,46871840,201401,202610,name contains a gliflozin
+0601023AL,Dapagliflozin/metformin,SGLT2,True,True,661342,201404,202610,name contains a gliflozin
+0601023AN,Empagliflozin,SGLT2,True,False,24746388,201408,202610,name contains a gliflozin
+0601023AY,Empagliflozin/linagliptin,SGLT2,True,True,44726,201906,202610,name contains a gliflozin
+0601023AR,Empagliflozin/metformin,SGLT2,True,True,855680,201510,202610,name contains a gliflozin
+0601023AX,Ertugliflozin,SGLT2,True,False,74128,201902,202610,name contains a gliflozin
+0601023AV,Saxagliptin/dapagliflozin,SGLT2,True,True,75449,201612,202610,name contains a gliflozin
+0601040E0,Diazoxide,excluded,False,False,29954,201401,202610,"treats low blood sugar, not diabetes control"
+0601040H0,Glucagon,excluded,False,False,1001210,201401,202610,"treats low blood sugar, not diabetes control"
+0601040I0,Glucose,excluded,False,False,3500276,201401,202610,"treats low blood sugar, not diabetes control"
+0601060X0,Glucose and ketone blood testing reagents,excluded,False,False,1680,201705,202610,"test strips and monitoring items, not medicines"
+0601060D0,Glucose blood testing reagents,excluded,False,False,81150426,201401,202610,"test strips and monitoring items, not medicines"
+0601060W0,Ketone blood testing reagents,excluded,False,False,3753390,201401,202610,"test strips and monitoring items, not medicines"
+060106000,Other screening and monitoring agent preparations,excluded,False,False,663,202305,202610,"test strips and monitoring items, not medicines"
+0601060U0,Urine testing reagents,excluded,False,False,1094487,201401,202610,"test strips and monitoring items, not medicines"
+0601012W0,Biphasic insulin aspart,insulin,True,False,10122554,201401,202610,"insulin, including insulin combinations"
+0601012F0,Biphasic insulin lispro,insulin,True,False,3827798,201401,202610,"insulin, including insulin combinations"
+0601012D0,Biphasic isophane insulin,insulin,True,False,8811918,201401,202610,"insulin, including insulin combinations"
+0601023AU,Ins degludec/liraglutide,insulin,True,True,194681,201411,202610,"insulin, including insulin combinations"
+0601011L0,Insulin Lispro,insulin,True,False,5614511,201401,202610,"insulin, including insulin combinations"
+0601011A0,Insulin aspart,insulin,True,False,26601494,201401,202610,"insulin, including insulin combinations"
+0601012Z0,Insulin degludec,insulin,True,False,5242805,201401,202610,"insulin, including insulin combinations"
+0601012X0,Insulin detemir,insulin,True,False,7441317,201401,202610,"insulin, including insulin combinations"
+0601012V0,Insulin glargine,insulin,True,False,21292183,201401,202610,"insulin, including insulin combinations"
+0601012AB,Insulin glargine/lixisenatide,insulin,True,True,5180,201905,202602,"insulin, including insulin combinations"
+0601011P0,Insulin glulisine,insulin,True,False,1089147,201401,202610,"insulin, including insulin combinations"
+0601011R0,Insulin human,insulin,True,False,3156,201401,202610,"insulin, including insulin combinations"
+0601012G0,Insulin zinc suspension,insulin,True,False,1983,201401,201910,"insulin, including insulin combinations"
+0601012N0,Insulin zinc suspension (Crystalline),insulin,True,False,2,201607,201607,"insulin, including insulin combinations"
+0601012S0,Isophane insulin,insulin,True,False,8212890,201401,202610,"insulin, including insulin combinations"
+0601012U0,Protamine zinc insulin,insulin,True,False,1563,201401,201910,"insulin, including insulin combinations"
+0601011N0,Soluble insulin (Neutral insulin),insulin,True,False,514997,201401,202610,"insulin, including insulin combinations"
+0601022B0,Metformin hydrochloride,metformin,True,False,296794523,201401,202610,biguanide section
+0601023A0,Acarbose,other,True,False,403646,201401,202610,no more specific rule
+0601023W0,Metformin hydrochloride/pioglitazone,other,True,True,441287,201401,202610,no more specific rule
+0601023V0,Metformin hydrochloride/rosiglitazone,other,True,True,25,201403,202304,no more specific rule
+0601023U0,Nateglinide,other,True,False,70746,201401,202511,no more specific rule
+0601023B0,Pioglitazone hydrochloride,other,True,False,9470764,201401,202610,no more specific rule
+0601023R0,Repaglinide,other,True,False,673025,201401,202610,no more specific rule
+0601023S0,Rosiglitazone,other,True,False,23,201401,202107,no more specific rule
+0601021E0,Chlorpropamide,sulfonylurea,True,False,17,201405,202508,sulfonylurea section
+0601021H0,Glibenclamide,sulfonylurea,True,False,229597,201401,202610,sulfonylurea section
+0601021M0,Gliclazide,sulfonylurea,True,False,85139764,201401,202610,sulfonylurea section
+0601021A0,Glimepiride,sulfonylurea,True,False,7592798,201401,202610,sulfonylurea section
+0601021P0,Glipizide,sulfonylurea,True,False,603368,201401,202610,sulfonylurea section
+0601021X0,Tolbutamide,sulfonylurea,True,False,264289,201401,202610,sulfonylurea section

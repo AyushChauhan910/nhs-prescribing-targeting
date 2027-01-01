@@ -1,0 +1,53 @@
+{
+  "started": "2027-01-01T10:09:10",
+  "frozen": {
+    "transform": "plain",
+    "strength": 0.1,
+    "features": [
+      "rate",
+      "half_change",
+      "class_share",
+      "semaglutide_rate",
+      "sglt2_share",
+      "list_size",
+      "area_trend"
+    ],
+    "rules": {
+      "biggest_list": "list_size",
+      "grew_most": "growth",
+      "highest_rate": "rate",
+      "half_year_rise": "half_change"
+    },
+    "top_share": 0.25,
+    "wobble_multiple": 2,
+    "min_items_for_phi": 120,
+    "items_floor": 12,
+    "min_patients": 1000,
+    "capacities": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "main_capacity": 0.1,
+    "resamples": 1000,
+    "seed": 20261231
+  },
+  "predictions_sha256": {
+    "predictions_main.csv": "843c627a03397433ea7d1f1322d6d5add610bb1b75ccc45b735b982bca86308b",
+    "predictions_main_without_merged.csv": "ede7370abed55171bc52c66ba821872b0ebf20e5f1a26b3a7e86819bdcf2666b",
+    "predictions_no_tirzepatide.csv": "c4d2f11396fc5025e6db6112799f14009085b0e9ccb75eb3f44563a8bb6a0600",
+    "predictions_no_tirzepatide_without_merged.csv": "c66614cc50f7fb8b1da71691757edba97d6b6dc397561953497f0c50425561a4"
+  },
+  "files_sha256": {
+    "config/model_frozen.json": "b398a3011da02fee5ce579c83111a1ed344bbb2f7a0cc29778542be9413aba55",
+    "src/nhsrx/model.py": "da6dbcb398b16ade3f75f5bd5dbaabffb95ab87df3cfc58a6620f5f9c174990f",
+    "src/nhsrx/analysis.py": "343fccf4ee26c1ecafdb4eac7ad883e8627d79047a146bbcae588886053df5e9",
+    "sql/00_views.sql": "987cf790fded6738bdb9770ba1b7988d2c88abda6fa6772d68ebb2c59626e843",
+    "scripts/phase4_test.py": "f8abcf1e3e2a383e152389d1a76f5265e3450f446bca80ffebd6915ad56c8e99",
+    "reports/merger_review.csv": "f7cb1eabb0d48a8c7783a58feda7437c16086e68abb45bd2605b22eec808babe",
+    "data/drug_class_map.csv": "1fecf9c27a5890f2752030eb46922d677eb477e00da7fdf10fb7ea4a8bf912a0",
+    "data/weight_loss_products.csv": "11c16ffd7c2c78920c478f6b5657f7c80d8062131ff567c0e413dc142892b327",
+    "PLAN.md": "c9a2ba258e80a0389eb20f5e4947e32b702f4b18e733635f86eb857eaa64fa88"
+  },
+  "finished": "2027-01-01T10:10:20"
+}
